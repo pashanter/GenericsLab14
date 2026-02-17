@@ -4,11 +4,11 @@ public class TicketTimeComparator implements Comparator<Ticket> {
 
     @Override
     public int compare(Ticket t1, Ticket t2) {
-        int timeForFirst = t1.getTimeTo() - t1.getTimeFrom();
+        int timeForFirts = t1.getTimeTo() - t1.getTimeFrom();
         int timeForSecond = t2.getTimeTo() - t2.getTimeFrom();
-        if (timeForFirst < timeForSecond) {
+        if (timeForFirts < timeForSecond) {
             return -1;
-        } else if (timeForFirst > timeForSecond) {
+        } else if (timeForFirts > timeForSecond) {
             return 1;
         } else {
             return 0;
